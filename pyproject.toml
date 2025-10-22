@@ -1,0 +1,37 @@
+[project]
+name = "dao_master"
+description = "ComfyUI_DAO_master is a collection of custom nodes for ComfyUI. These nodes provide additional tools for image creation, manipulation, and visual experimentation, with a focus on vector workflows (DXF & SVG) and production utilities."
+version = "1.0.0"
+license = {file = "LICENSE"} 
+# classifiers = [
+#     # For OS-independent nodes (works on all operating systems)
+#     "Operating System :: OS Independent",
+#
+#     # OR for OS-specific nodes, specify the supported systems:
+#     "Operating System :: Microsoft :: Windows",  # Windows specific
+#     "Operating System :: POSIX :: Linux",  # Linux specific
+#     "Operating System :: MacOS",  # macOS specific
+#
+#     # GPU Accelerator support. Pick the ones that are supported by your extension.
+#     "Environment :: GPU :: NVIDIA CUDA",    # NVIDIA CUDA support
+#     "Environment :: GPU :: AMD ROCm",       # AMD ROCm support
+#     "Environment :: GPU :: Intel Arc",      # Intel Arc support
+#     "Environment :: NPU :: Huawei Ascend",  # Huawei Ascend support
+#     "Environment :: GPU :: Apple Metal",    # Apple Metal support
+# ]
+
+dependencies = ["# Dépendances Python pour ComfyUI_DAO_master", "#", "# Ces bibliothèques sont nécessaires pour le fonctionnement de certains nodes.", "# Vous pouvez les installer en une seule fois avec la commande :", "# pip install -r requirements.txt", "# --- Pour les nodes DXF ---", "ezdxf", "# --- Pour les nodes SVG et la conversion ---", "# Manipulation et rendu SVG", "cairosvg", "svgpathtools", "lxml", "# Opérations géométriques (booléennes SVG, analyse)", "pyclipper", "shapely", "# Vectorisation d'images (utilisé par Convert IMG -> SVG)", "# NOTE : En plus de ce package Python, il est fortement recommandé d'installer", "# l'exécutable \"potrace\" sur votre système pour de meilleures performances.", "# potrace", "# --- Pour le node Text Maker (vectorisation de texte) ---", "matplotlib"]
+
+[project.urls]
+Repository = "https://github.com/orion4d/ComfyUI_DAO_master"
+#  Used by Comfy Registry https://registry.comfy.org
+Documentation = "https://github.com/orion4d/ComfyUI_DAO_master/wiki"
+"Bug Tracker" = "https://github.com/orion4d/ComfyUI_DAO_master/issues"
+
+[tool.comfy]
+PublisherId = ""
+DisplayName = "ComfyUI_DAO_master"
+Icon = ""
+includes = [] 
+# "requires-comfyui" = ">=1.0.0"  # ComfyUI version compatibility
+
